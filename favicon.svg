@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>마포셔츠룸 초보 안내</title>
+  <rect width="64" height="64" rx="11" fill="hsl(250 59% 33%)"/>
+  <g transform="rotate(180 32 32)"><rect x="14" y="34" width="9" height="16" rx="2" fill="hsl(250 24% 96%)"/><rect x="27" y="26" width="9" height="24" rx="2" fill="hsl(250 24% 96%)"/><rect x="40" y="16" width="9" height="34" rx="2" fill="hsl(354 68% 64%)"/></g>
+</svg>
